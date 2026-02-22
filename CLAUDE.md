@@ -1,3 +1,5 @@
+﻿@AGENTS.md
+
 # Claude Code Rules
 
 This file is generated during init for the selected agent.
@@ -205,6 +207,16 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 - `history/prompts/` — Prompt History Records
 - `history/adr/` — Architecture Decision Records
 - `.specify/` — SpecKit Plus templates and scripts
+
+## MCP Server
+
+The SpecKit MCP server is registered via `.mcp.json` at the project root.
+
+- **Server**: `scripts/speckit_mcp/server.py`
+- **Prompts**: 13 (one per `.claude/commands/` file, auto-discovered)
+- **Resources**: `speckit://constitution`, `speckit://specs`
+
+Claude Code loads this automatically. See `AGENTS.md` → Available MCP Prompts.
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
